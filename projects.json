@@ -1392,6 +1392,21 @@
         "href": "https://prompter.ranzi.space",
         "order": 5
       }
+    },
+    {
+      "slug": "voice-studio",
+      "title": "voice-studio",
+      "tagline": "主播音色建档：录一段参考音，自动切段试合成、盲听选定，产出音色档案",
+      "status": "active",
+      "tier": 2,
+      "github": "https://github.com/ranzi0000/voice-studio",
+      "live": null,
+      "tags": [
+        "Python",
+        "IndexTTS"
+      ],
+      "show_on_site": true,
+      "show_on_dashboard": false
     }
   ],
   "_archived_local": [
