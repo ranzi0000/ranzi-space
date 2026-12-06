@@ -1394,6 +1394,31 @@
       }
     },
     {
+      "slug": "shebao-jiaofu",
+      "title": "社保规划书",
+      "tagline": "社保咨询交付工作台：贴客户原话，约十秒出一张表格式规划书长图",
+      "status": "active",
+      "tier": 2,
+      "github": null,
+      "live": "https://jiaofu.ranzi.space",
+      "tags": [
+        "社保",
+        "交付",
+        "规划书"
+      ],
+      "show_on_site": true,
+      "show_on_dashboard": true,
+      "access": "auth",
+      "local_path": "~/Projects/shebao-live",
+      "dash": {
+        "group": "tool",
+        "title": "社保规划书",
+        "sub": "贴原话 · 出规划书 · 导出图片",
+        "href": "https://jiaofu.ranzi.space",
+        "order": 6
+      }
+    },
+    {
       "slug": "voice-studio",
       "title": "voice-studio",
       "tagline": "主播音色建档：录一段参考音，自动切段试合成、盲听选定，产出音色档案",
