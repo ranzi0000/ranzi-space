@@ -1432,6 +1432,18 @@
       ],
       "show_on_site": true,
       "show_on_dashboard": false
+    },
+    {
+      "slug": "daya-course",
+      "title": "daya-course",
+      "tagline": "大雅说直播·主播培训课 2026版199课程 语料底座",
+      "status": "active",
+      "tier": 2,
+      "github": "https://github.com/ranzi0000/daya-course",
+      "live": null,
+      "tags": [],
+      "show_on_site": true,
+      "show_on_dashboard": false
     }
   ],
   "_archived_local": [
