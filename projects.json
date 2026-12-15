@@ -1420,18 +1420,27 @@
     },
     {
       "slug": "voice-studio",
-      "title": "voice-studio",
-      "tagline": "主播音色建档：录一段参考音，自动切段试合成、盲听选定，产出音色档案",
+      "title": "配音台",
+      "tagline": "贴文案、选声音，出一条 mp3；哪句不满意单独重合",
       "status": "active",
       "tier": 2,
       "github": "https://github.com/ranzi0000/voice-studio",
-      "live": null,
+      "live": "https://voice.ranzi.space",
       "tags": [
         "Python",
-        "IndexTTS"
+        "Drama",
+        "aiohttp"
       ],
       "show_on_site": true,
-      "show_on_dashboard": false
+      "show_on_dashboard": true,
+      "access": "auth",
+      "dash": {
+        "group": "create",
+        "title": "配音台",
+        "sub": "贴文案 · 选声音 · 出 mp3",
+        "href": "https://voice.ranzi.space",
+        "order": 13
+      }
     },
     {
       "slug": "daya-course",
