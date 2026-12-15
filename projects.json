@@ -1421,7 +1421,7 @@
     {
       "slug": "voice-studio",
       "title": "配音台",
-      "tagline": "贴文案、选声音，出一条 mp3；哪句不满意单独重合",
+      "tagline": "贴文案、选声音，出一条 mp3；哪句不满意单独重读",
       "status": "active",
       "tier": 2,
       "github": "https://github.com/ranzi0000/voice-studio",
@@ -1438,8 +1438,10 @@
         "group": "create",
         "title": "配音台",
         "sub": "贴文案 · 选声音 · 出 mp3",
+        "main": "用你的声音配音",
         "href": "https://voice.bbxxgg.top",
-        "order": 13
+        "big": true,
+        "order": 4.2
       }
     },
     {

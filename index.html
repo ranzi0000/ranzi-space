@@ -216,6 +216,8 @@ section[hidden] { display: none; }
 }
 .card::before, .entry::before { content: ""; position: absolute; left: -14px; top: 0; bottom: -1px; width: 1px; background: var(--rule); }
 .card:has(.card-items) { grid-column: span 2; }
+/* 列表卡占两格，后面正好三张时最后一张会单独掉到下一行：让它占满整行，不留空 */
+.card:has(.card-items) + .card + .card + .card:last-child { grid-column: 1 / -1; }
 @media (max-width: 380px) { .card:has(.card-items) { grid-column: auto; } }
 .card:active, .entry:active { background: var(--hover); }
 .card:hover .card-name, .entry:hover .entry-title { color: var(--vermilion); }
